@@ -14,53 +14,44 @@
   <item type="drawable" name="owntv_splash_name_board">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_mark_board">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_mark_small_board">@drawable/receiver_mark_small</item>
-  <item type="drawable" name="owntv_banner_board">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_splash_cobalt">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_static_cobalt">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_name_cobalt">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_mark_cobalt">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_mark_small_cobalt">@drawable/receiver_mark_small</item>
-  <item type="drawable" name="owntv_banner_cobalt">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_splash_eggshell">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_static_eggshell">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_name_eggshell">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_mark_eggshell">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_mark_small_eggshell">@drawable/receiver_mark_small</item>
-  <item type="drawable" name="owntv_banner_eggshell">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_splash_olive">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_static_olive">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_name_olive">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_mark_olive">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_mark_small_olive">@drawable/receiver_mark_small</item>
-  <item type="drawable" name="owntv_banner_olive">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_splash_olive_cream">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_static_olive_cream">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_name_olive_cream">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_mark_olive_cream">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_mark_small_olive_cream">@drawable/receiver_mark_small</item>
-  <item type="drawable" name="owntv_banner_olive_cream">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_splash_petrol">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_static_petrol">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_name_petrol">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_mark_petrol">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_mark_small_petrol">@drawable/receiver_mark_small</item>
-  <item type="drawable" name="owntv_banner_petrol">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_splash_pixel">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_static_pixel">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_name_pixel">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_mark_pixel">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_mark_small_pixel">@drawable/receiver_mark_small</item>
-  <item type="drawable" name="owntv_banner_pixel">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_splash_sunflower">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_static_sunflower">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_name_sunflower">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_mark_sunflower">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_mark_small_sunflower">@drawable/receiver_mark_small</item>
-  <item type="drawable" name="owntv_banner_sunflower">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_splash_tomato">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_static_tomato">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_splash_name_tomato">@drawable/receiver_wordmark</item>
   <item type="drawable" name="owntv_mark_tomato">@drawable/receiver_splash</item>
   <item type="drawable" name="owntv_mark_small_tomato">@drawable/receiver_mark_small</item>
-  <item type="drawable" name="owntv_banner_tomato">@drawable/receiver_wordmark</item>
 </resources>
