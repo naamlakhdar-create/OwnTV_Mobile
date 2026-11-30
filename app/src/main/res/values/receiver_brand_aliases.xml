@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <item type="mipmap" name="receiver_icon">@mipmap/receiver_icon</item>
   <item type="mipmap" name="owntv_icon_board">@mipmap/receiver_icon</item>
   <item type="mipmap" name="owntv_icon_cobalt">@mipmap/receiver_icon</item>
   <item type="mipmap" name="owntv_icon_eggshell">@mipmap/receiver_icon</item>
