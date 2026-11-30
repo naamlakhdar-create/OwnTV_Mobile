@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Launch-window background. Same brand background as the TV app so the two apps look like one
-         product on a device that has both installed. -->
+    <!-- Receiver IPTV launch-window background. -->
     <color name="owntv_window_bg">#07182E</color>
 </resources>
