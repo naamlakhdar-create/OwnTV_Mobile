@@ -96,6 +96,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      # Keep the pseudolocale build on the same Core source revision as Android PR checks.
+      # The app contains call sites introduced with Core 1.0.73, which is not yet published.
+      - name: Checkout OwnTV Core source
+        uses: actions/checkout@v7
+        with:
+          repository: ahXN00/OwnTV_Core
+          ref: main
+          path: OwnTV_Core
       - name: Set up JDK 25
         uses: actions/setup-java@v6
         with:
@@ -108,7 +116,7 @@ jobs:
           # action still asks for it by default, which fails the whole setup step.
           packages: 'platform-tools'
       - name: Assemble standard debug + release APKs
-        run: ./gradlew :app:assembleStandardDebug :app:assembleStandardRelease --console=plain
+        run: ./gradlew -Powntv.corePath=OwnTV_Core :app:assembleStandardDebug :app:assembleStandardRelease --console=plain
       - name: Verify pseudolocale packaging
         env:
           ANDROID_HOME: ${{ env.ANDROID_HOME }}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Receiver IPTV is the product name of this downstream mobile build. -->
+    <string name="app_name" translatable="false">Receiver IPTV</string>
+</resources>
